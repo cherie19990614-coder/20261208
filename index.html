@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>p5.js + Three.js 3D 多人海港平台場景</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" type="text/css" href="style.css" />
+  <!-- 優先載入本機 libraries/p5.min.js，若找不到則自動改用 CDN -->
+  <script src="libraries/p5.min.js" onerror="this.onerror=null;this.src='https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js';"></script>
+  <!-- 載入 Three.js r128 函式庫 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- 直接從共用主機匯入 mp.js（無需額外撰寫本機 mp.js） -->
+  <script src="https://cfchen58.synology.me:3443/mp.js"></script>
+</head>
+<body>
+  <script src="scene.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>
